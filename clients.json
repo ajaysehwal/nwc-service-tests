@@ -1,0 +1,30 @@
+[
+  {
+    "secretKey": "8bc8997a1170af9f444fe66b35e88bf1c48d07059de461822cfd22542879df61",
+    "pubkey": "676fa379283ba0f052efa25013e44e253c02ed8fccd83bf5ba273f8374c07de0",
+    "nwcUrl": "nostr+walletconnect://2847c4350ac741c45a985b886a528871d46290aedd4b1227021b14be077d62c2?relay=wss%3A%2F%2Frelay.getalby.com%2Fv1&secret=8bc8997a1170af9f444fe66b35e88bf1c48d07059de461822cfd22542879df61&version=1",
+    "relay": "wss://relay.getalby.com/v1",
+    "createdAt": 1755953201567
+  },
+  {
+    "secretKey": "1d6cd22451ad62b5cab99ab5ce9f757d22a6bbc0810ac42664088df018278cea",
+    "pubkey": "a76e05761c8b14337ce8cef1156cb42459bf394f00fc533b6423c4274908b1c6",
+    "nwcUrl": "nostr+walletconnect://2847c4350ac741c45a985b886a528871d46290aedd4b1227021b14be077d62c2?relay=wss%3A%2F%2Frelay.getalby.com%2Fv1&secret=1d6cd22451ad62b5cab99ab5ce9f757d22a6bbc0810ac42664088df018278cea&version=1",
+    "relay": "wss://relay.getalby.com/v1",
+    "createdAt": 1755953229612
+  },
+  {
+    "secretKey": "5ff1b568eead57f7c253789cdaa132cebfa17f218349ef95fda1b89661efcd15",
+    "pubkey": "da685f4a5a25227e209da3ca6dd06b7ac9506fe32710d3a9a50c31b5a62e6453",
+    "nwcUrl": "nostr+walletconnect://2847c4350ac741c45a985b886a528871d46290aedd4b1227021b14be077d62c2?relay=wss%3A%2F%2Fnos.lol&secret=5ff1b568eead57f7c253789cdaa132cebfa17f218349ef95fda1b89661efcd15&version=1",
+    "relay": "wss://nos.lol",
+    "createdAt": 1755953230134
+  },
+  {
+    "secretKey": "82d48f930c030ae54cb55d9bba8e4c257b9642f02f37121eb51d3e4b29f5ec26",
+    "pubkey": "ca3c1385e911cdecc7315adf0d01c8afff51958c7ebaa115ac2868597fd97a31",
+    "nwcUrl": "nostr+walletconnect://2847c4350ac741c45a985b886a528871d46290aedd4b1227021b14be077d62c2?relay=wss%3A%2F%2Frelay.damus.io&secret=82d48f930c030ae54cb55d9bba8e4c257b9642f02f37121eb51d3e4b29f5ec26&version=1",
+    "relay": "wss://relay.damus.io",
+    "createdAt": 1755953230669
+  }
+]
